@@ -1,0 +1,161 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Алла Исаева · UGC-портфолио</title>
+<meta name="description" content="Алла Исаева. UGC-видео для брендов: уход, распаковки, спорт, дом, еда.">
+<meta name="robots" content="noindex">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='16' cy='16' r='16' fill='%23A3264A'/%3E%3C/svg%3E">
+<meta property="og:title" content="Алла Исаева · UGC-портфолио"><meta property="og:description" content="Видео для брендов: уход, распаковки, спорт, дом, еда.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Golos+Text:wght@400;500;600&family=Great+Vibes&family=Oranienbaum&display=swap" rel="stylesheet">
+<style>
+:root{--pink:#F6DDE0;--pale:#FCF3F3;--forest:#1F3329;--soft:#5A6C61;--lime:#D3E33B;--berry:#A3264A;--line:rgba(31,51,41,.18);
+--disp:Oranienbaum,Georgia,serif;--hand:"Great Vibes",cursive;--body:"Golos Text",system-ui,sans-serif}
+*{box-sizing:border-box;margin:0}[hidden]{display:none!important}html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{background:var(--pink);color:var(--forest);font:400 17px/1.5 var(--body);overflow-x:hidden;padding-bottom:env(safe-area-inset-bottom)}
+button,a,textarea{font:inherit;color:inherit}button{cursor:pointer;border:0;background:none}a{text-decoration:none}
+:focus-visible{outline:3px solid var(--berry);outline-offset:3px}
+.wrap{max-width:1240px;margin:0 auto;padding:0 28px}
+nav{position:absolute;inset:0 0 auto;z-index:5}nav .wrap{display:flex;align-items:center;gap:28px;padding-top:22px}
+nav a{font-size:15px;font-weight:500;padding:8px 0}nav a:hover{text-decoration:underline;text-underline-offset:5px}
+nav .lang{margin-left:auto;display:flex;border:1.5px solid var(--forest);border-radius:99px;overflow:hidden}
+.lang button{padding:7px 14px;font-size:14px;font-weight:600;min-height:36px}.lang [aria-pressed=true]{background:var(--forest);color:var(--pink)}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:52px;padding:0 26px;border-radius:99px;background:var(--forest);color:#fff;font-weight:600;transition:transform .2s}
+.btn:hover{transform:translateY(-2px)}.btn.lime{background:var(--lime);color:var(--forest)}.btn.line{background:none;color:inherit;box-shadow:inset 0 0 0 1.5px currentColor}
+/* hero */
+.hero{position:relative;padding:104px 0 0;text-align:center;overflow:hidden}
+.name{position:relative;font:400 clamp(92px,21vw,300px)/.8 var(--disp);letter-spacing:-.035em;text-transform:uppercase}
+.name i{position:absolute;left:50%;top:100%;transform:translate(-50%,-52%) rotate(-4deg);font:400 .4em/1 var(--hand);letter-spacing:0;text-transform:none;color:var(--berry);white-space:nowrap;z-index:3}
+.hero p{max-width:30em;margin:clamp(44px,6.5vw,92px) auto 24px;font-size:clamp(18px,1.7vw,21px)}
+.acts{display:flex;gap:12px;justify-content:center;flex-wrap:wrap}
+.fan{position:relative;height:clamp(300px,36vw,470px);margin-top:44px}
+.fan .card{position:absolute;left:50%;top:0;width:clamp(150px,19vw,240px);margin-left:calc(clamp(150px,19vw,240px)/-2);transform-origin:50% 135%;transition:transform .55s cubic-bezier(.2,.8,.2,1);transform:rotate(calc(var(--n)*17deg + var(--lean,0deg)))}
+.fan .card:hover,.fan .card:focus-visible{transform:rotate(calc(var(--n)*17deg + var(--lean,0deg))) translateY(-24px);z-index:4}
+/* card */
+.card{display:block;position:relative;aspect-ratio:9/16;border-radius:20px;overflow:hidden;text-align:left;color:#fff;background:var(--c1);padding:0;width:100%}
+.card::before{content:"";position:absolute;inset:0;background:radial-gradient(90% 60% at 20% 12%,var(--c2),transparent 70%),radial-gradient(80% 55% at 95% 80%,var(--c3),transparent 72%)}
+.card video,.card img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.card.has::after{content:"";position:absolute;inset:45% 0 0;background:linear-gradient(transparent,rgba(15,25,20,.78))}.card.has .v{padding:3px 10px;margin:-1px 0 0 -4px;border-radius:99px;background:rgba(15,25,20,.55)}
+.card .t{position:absolute;left:16px;right:16px;bottom:16px;z-index:2;color:var(--ink,#fff)}
+.card.has .t,.card.has .v{color:#fff}
+.card .t b{display:block;font:400 clamp(20px,2vw,27px)/1.05 var(--disp);margin-bottom:7px;text-wrap:balance}
+.card .t span{font-size:14px;font-weight:500}
+.card .v{position:absolute;top:14px;left:16px;z-index:2;font-size:14px;font-weight:600;color:var(--ink,#fff)}
+.card .p{position:absolute;top:10px;right:10px;z-index:2;width:38px;height:38px;border-radius:50%;background:var(--lime);display:grid;place-items:center;transition:transform .25s}
+.card .p::after{content:"";border:solid transparent;border-width:6px 0 6px 10px;border-left-color:var(--forest);margin-left:3px}.card:hover .p{transform:scale(1.18)}
+.lime{--c1:#B9CC2B;--c2:#E6F07A;--c3:#7F9A2B;--ink:#1F3329}.blush{--c1:#E3A5AE;--c2:#FBE1E2;--c3:#C97886;--ink:#1F3329}.rose{--c1:#C85A78;--c2:#EFA0B1;--c3:#8E2C49}
+.moss{--c1:#4C6B52;--c2:#93A987;--c3:#233B2E}.sand{--c1:#CDB79C;--c2:#F1E6D6;--c3:#A78A69;--ink:#1F3329}.milk{--c1:#E6DDD6;--c2:#fff;--c3:#C6B6AC;--ink:#1F3329}
+.ice{--c1:#9DBAC4;--c2:#E2EEF0;--c3:#5F8794;--ink:#1F3329}.cocoa{--c1:#6D4434;--c2:#B98468;--c3:#3B211A}.berry{--c1:#9B2141;--c2:#D9647D;--c3:#5B0F25}
+/* brands */
+.brands{background:var(--forest);color:var(--pink);overflow:hidden;position:relative;z-index:4;padding:22px 0}
+.bl{text-align:center;font-size:14px;margin-bottom:14px}.track{display:flex;width:max-content;animation:run 38s linear infinite}.track span{font:400 27px/1 var(--disp);padding:0 30px;white-space:nowrap}
+.brands:hover .track{animation-play-state:paused}@keyframes run{to{transform:translateX(-50%)}}
+section{padding:104px 0}h2{font:400 clamp(44px,7vw,92px)/.95 var(--disp);letter-spacing:-.025em;text-wrap:balance}
+h2 i{font:400 1.05em/.8 var(--hand);color:var(--berry);letter-spacing:0;padding-right:.08em}
+/* work */
+#work{background:var(--pale)}
+.chips{display:flex;gap:8px;flex-wrap:wrap;margin:30px 0 34px}
+.chips button{min-height:46px;padding:0 20px;border-radius:99px;box-shadow:inset 0 0 0 1.5px var(--line);font-weight:500;transition:background .2s}
+.chips button:hover{background:var(--pink)}.chips [aria-pressed=true]{background:var(--forest)!important;color:#fff;box-shadow:none}
+.grid{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}.grid .card{transition:transform .3s}.grid .card:hover{transform:translateY(-6px)}
+@media(prefers-reduced-motion:no-preference){.grid .card{animation:pop .45s both cubic-bezier(.2,.8,.2,1)}@keyframes pop{from{opacity:0;transform:translateY(18px)}}}
+/* numbers */
+.num{display:grid;grid-template-columns:1.5fr 1fr;gap:60px;align-items:end}
+.big{font:400 clamp(130px,25vw,350px)/.76 var(--disp);letter-spacing:-.05em}
+.num p{max-width:24em}.rows{border-top:1.5px solid var(--forest);margin-top:30px}
+.rows a{display:flex;justify-content:space-between;gap:20px;padding:15px 0;border-bottom:1px solid var(--line)}.rows a:hover span{text-decoration:underline;text-underline-offset:4px}.rows b{font:400 28px/1 var(--disp);white-space:nowrap}
+/* about */
+#about{background:var(--forest);color:var(--pale)}#about h2 i{color:var(--lime)}
+.about{display:grid;grid-template-columns:1fr 1fr;gap:70px;align-items:start}.about p{font-size:20px;margin-bottom:18px;max-width:29em}
+.can{margin-top:8px}.can details{border-top:1px solid rgba(252,243,243,.28)}.can details:last-child{border-bottom:1px solid rgba(252,243,243,.28)}
+.can summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;align-items:center;min-height:68px;font:400 29px/1.1 var(--disp)}.can summary::-webkit-details-marker{display:none}
+.can summary::after{content:"+";font:400 30px/1 var(--body);color:var(--lime);transition:transform .25s}.can [open] summary::after{transform:rotate(45deg)}.can details p{font-size:17px;padding-bottom:20px;margin:0}
+/* brief */
+.brief{display:grid;grid-template-columns:1.15fr 1fr;gap:60px;margin-top:44px;align-items:start}
+.brief h3{font-size:17px;font-weight:600;margin-bottom:12px}.brief .chips{margin:0 0 28px}
+.note{background:#fff;border-radius:24px;padding:28px;position:sticky;top:24px}
+.note textarea{width:100%;min-height:210px;border:0;resize:vertical;font-size:18px;line-height:1.55;background:none;color:var(--forest);margin-bottom:16px}
+.note .acts{justify-content:flex-start}
+footer{padding:34px 0 110px;font-size:14px;color:var(--soft);border-top:1px solid var(--line)}footer .wrap{display:flex;gap:12px 30px;flex-wrap:wrap}footer a{font-weight:600;color:var(--forest)}
+/* viewer */
+dialog{border:0;padding:0;margin:auto;background:none;max-width:none;max-height:none;color:#fff}dialog::backdrop{background:rgba(20,33,27,.93)}
+.view{display:grid;grid-template-columns:auto 300px;gap:44px;align-items:center}
+.stage{height:min(84vh,780px);aspect-ratio:9/16;border-radius:24px;overflow:hidden;background:#fff;position:relative}.stage video{background:#111}.stage video,.stage iframe{width:100%;height:100%;border:0;display:block;object-fit:cover}
+.view h3{font:400 44px/1 var(--disp);margin:8px 0 18px;text-wrap:balance}.view .acts{justify-content:flex-start;margin-top:26px}
+.round{width:52px;height:52px;border-radius:50%;box-shadow:inset 0 0 0 1.5px #fff;font-size:22px}.round:hover{background:#fff;color:var(--forest)}
+.draft{position:fixed;left:16px;bottom:16px;z-index:20;background:var(--lime);padding:7px 14px;border-radius:99px;font-size:13px;font-weight:600}
+.bar{display:none}
+@media(max-width:820px){.wrap{padding:0 18px}nav a{display:none}section{padding:72px 0}.grid{grid-template-columns:1fr 1fr;gap:10px}
+.num,.about,.brief{grid-template-columns:1fr;gap:38px}.fan .card{transform:rotate(calc(var(--n)*11deg)) translateX(calc(var(--n)*8px))}
+.card{border-radius:15px}.card .t{left:12px;right:12px;bottom:12px}.chips.f{flex-wrap:nowrap;overflow-x:auto;margin-inline:-18px;padding:2px 18px;scrollbar-width:none}.chips.f button{flex:none}
+.view{grid-template-columns:1fr;gap:14px;justify-items:center;text-align:center}.stage{height:min(68vh,calc((100vw - 36px)*16/9))}.view h3{font-size:28px;margin:2px 0 0}.view .acts{justify-content:center;margin-top:4px}
+.note{position:static;padding:20px}
+.draft{bottom:calc(76px + env(safe-area-inset-bottom))}.bar{display:flex;position:fixed;left:12px;right:12px;bottom:calc(12px + env(safe-area-inset-bottom));z-index:15}.bar{transition:transform .3s}.bar.off{transform:translateY(160%)}.bar .btn{flex:1;box-shadow:0 6px 24px rgba(31,51,41,.28)}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}html{scroll-behavior:auto}.track{width:auto;flex-wrap:wrap;justify-content:center;gap:14px 0}.track [aria-hidden]{display:none}}
+</style></head>
+<body>
+<nav><div class="wrap"><a href="#work" data-t="nWork"></a><a href="#about" data-t="nAbout"></a><a href="#brief" data-t="nBrief"></a>
+<div class="lang" role="group" aria-label="Language"><button data-l="ru">RU</button><button data-l="en">EN</button></div></div></nav>
+<header class="hero"><div class="wrap"><h1 class="name"><span data-t="first"></span><i data-t="hand"></i></h1><p data-t="lead"></p>
+<div class="acts"><a class="btn" href="#brief" data-t="cta"></a><a class="btn line" href="#work" data-t="see"></a></div></div><div class="fan" id="fan"></div></header>
+<div class="brands"><p class="bl" data-t="inVids"></p><div class="track" id="track"></div></div>
+<main>
+<section id="work"><div class="wrap"><h2 data-t="hWork"></h2><div class="chips f" id="filters"></div><div class="grid" id="grid"></div></div></section>
+<section><div class="wrap num"><div><div class="big" data-t="bigN"></div></div><div><p data-t="bigT"></p><div class="rows" id="rows"></div></div></div></section>
+<section id="about"><div class="wrap about"><div><h2 data-t="hAbout" style="margin-bottom:34px"></h2><p data-t="a1"></p><p data-t="a2"></p></div><div class="can" id="can"></div></div></section>
+<section id="brief"><div class="wrap"><h2 data-t="hBrief"></h2><div class="brief"><div id="qs"></div>
+<div class="note"><textarea id="msg" aria-label="Message"></textarea><div class="acts"><button class="btn lime" id="copy" data-t="copy"></button><a class="btn line" id="dm" target="_blank" rel="noopener">Instagram Direct</a><a class="btn line" id="tg" target="_blank" rel="noopener">Telegram</a><a class="btn line" id="mail" hidden>Email</a></div></div></div></div></section>
+</main>
+<footer><div class="wrap"><span data-t="foot"></span><a target="_blank" rel="noopener" id="fig">Instagram</a><a target="_blank" rel="noopener" id="ftg">Telegram</a><span data-t="legal"></span></div></footer>
+<div class="bar off"><a class="btn" href="#brief" data-t="cta"></a></div>
+<dialog id="dlg" aria-labelledby="vt"><div class="view"><div class="stage" id="stage"></div><div><span id="vb"></span><h3 id="vt"></h3><span id="vv"></span><div class="acts"><button class="round" id="prev">←</button><button class="round" id="next">→</button><button class="round" id="close">×</button></div></div></div></dialog>
+<script src="content.js"></script>
+<script>
+const T={ru:{nWork:"Работы",nAbout:"Обо мне",nBrief:"Написать",first:"Алла",hand:"видео для брендов",lead:"UGC-креатор. Снимаю уход, распаковки, спорт и уютный быт так, чтобы продукт хотелось взять в руки.",cta:"Обсудить видео",see:"Смотреть работы",
+hWork:"Выбирайте, <i>что посмотреть</i>",bigN:"2,2 млн",bigT:"просмотров у ролика «Зарплата жены» в личном блоге. Ещё ролики оттуда:",hAbout:"Дом в лесу, <i>пруд</i> и камера",
+a1:"Я Алла. Живу за городом и веду блог о красоте, спорте и медленной жизни.",a2:"Мой дом, кухня, утренний свет и лес за окном становятся декорациями для вашего продукта. Студия не нужна.",
+hBrief:"Соберите <i>бриф</i> за минуту",copy:"Скопировать",inVids:"Бренды в моих видео",copied:"Скопировано",foot:"Алла Исаева, UGC",legal:"Instagram принадлежит компании Meta, которая признана экстремистской организацией и запрещена в РФ.",
+views:"просмотров",play:"Смотреть",prev:"Предыдущее",next:"Следующее",close:"Закрыть",cats:{all:"Все",unbox:"Распаковки",sport:"Спорт",skin:"Уход",home:"Дом и день",food:"Еда",fashion:"Одежда"},
+can:[["Распаковка","От коробки до первого впечатления. Лицо в кадре или только руки."],["Продукт в рутине","Утро, уход, вечер дома. Продукт появляется там, где им правда пользуются."],["Спорт и студии","Йога, пилатес, растяжка. Показываю одежду в движении, а студию через настоящую тренировку."],["Обзор","Пробую, показываю текстуру или разрез и честно говорю, что понравилось."],["Эстетичный ролик","Крупные планы, свет и детали. Можно без лица и без голоса."]],
+q:[["Что снимаем?",["уход","макияж","еду","одежду","спортивную одежду","фитнес-студию","товары для дома"]],["Какой формат?",["распаковка","продукт в рутине","обзор","эстетичный ролик"]],["Сколько видео?",["1","3","5 и больше"]]],
+m:(a,b,c)=>`Алла, здравствуйте!\n\nМы хотим снять ${a}. Формат: ${b}. Количество видео: ${c}.\n\nБренд: \nСроки: \n\nРасскажите, пожалуйста, об условиях.`},
+en:{nWork:"Work",nAbout:"About",nBrief:"Contact",first:"Alla",hand:"videos for brands",lead:"UGC creator. I film skincare, unboxings, sport and cozy home life so people want to pick the product up.",cta:"Plan a video",see:"See the work",
+hWork:"Pick something <i>to watch</i>",bigN:"2.2M",bigT:"views on “The wife’s salary”, a reel on my personal blog. More from the blog:",hAbout:"A forest house, <i>a pond</i> and a camera",
+a1:"I’m Alla. I live in the countryside and run a blog about beauty, sport and slow life.",a2:"My house, my kitchen, the morning light and the forest outside become the set for your product. No studio needed.",
+hBrief:"Build a <i>brief</i> in a minute",copy:"Copy message",inVids:"Brands in my videos",copied:"Copied",foot:"Alla Isaeva, UGC",legal:"",views:"views",play:"Watch",prev:"Previous",next:"Next",close:"Close",cats:{all:"All",unbox:"Unboxing",sport:"Sport",skin:"Skincare",home:"Home & day",food:"Food",fashion:"Fashion"},
+can:[["Unboxing","From the box to the first impression. On camera or hands only."],["Product in a routine","Morning, skincare, an evening at home. The product shows up where it’s really used."],["Sport and studios","Yoga, pilates, stretching. I show the clothes in motion and the studio through a real workout."],["Review","I try it, show the texture or the inside, and say honestly what I liked."],["Aesthetic video","Close-ups, light and detail. Works without a face or a voice."]],
+q:[["What are we filming?",["skincare","makeup","food","fashion","activewear","a fitness studio","home goods"]],["Which format?",["unboxing","product in a routine","review","aesthetic video"]],["How many videos?",["1","3","5 or more"]]],
+m:(a,b,c)=>`Hi Alla!\n\nWe’d like to film ${a}. Format: ${b}. Number of videos: ${c}.\n\nBrand: \nTimeline: \n\nCould you share your terms?`}};
+const $=s=>document.querySelector(s),esc=s=>s.replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+let L="ru",F="all",list=WORKS,cur=0,A=[0,0,0];
+try{L=localStorage.lang||((navigator.language||"ru").startsWith("ru")?"ru":"en")}catch(e){}
+const br=w=>L==="en"&&w.brandEn||w.brand,vw=w=>L==="ru"?w.views.replace("M"," млн").replace("K"," тыс.").replace(".",(m,i)=>i<w.views.length-2?",":"."):w.views;
+function card(w){const h=w.video||w.poster;return `<button class="card ${w.tone} ${h?"has":""}" data-id="${w.id}" aria-label="${T[L].play}: ${esc(w[L])}, ${esc(br(w))}">${w.video?`<video src="${w.clip||w.video}" ${w.poster?`poster="${w.poster}"`:""} muted loop playsinline preload="none"></video>`:w.poster?`<img src="${w.poster}" alt="">`:""}${w.views?`<span class="v">${vw(w)}</span>`:""}<span class="p"></span><span class="t"><b>${esc(w[L])}</b><span>${esc(br(w))}</span></span></button>`}
+const io=new IntersectionObserver(es=>es.forEach(e=>e.isIntersecting?e.target.play().catch(()=>{}):e.target.pause()),{threshold:.35});
+const watch=()=>{io.disconnect();if(!matchMedia("(prefers-reduced-motion:reduce)").matches)document.querySelectorAll(".card video").forEach(v=>io.observe(v))};
+function grid(){list=WORKS.filter(w=>F==="all"||w.cat.split(" ").includes(F));$("#grid").innerHTML=list.map(card).join("");document.querySelectorAll("#filters button").forEach(b=>b.setAttribute("aria-pressed",b.dataset.f===F));watch()}
+function msg(){const q=T[L].q;$("#msg").value=T[L].m(...A.map((i,n)=>q[n][1][i]));document.querySelectorAll("#qs button").forEach(b=>b.setAttribute("aria-pressed",A[b.dataset.q]==b.dataset.i))}
+function draw(){const t=T[L];document.documentElement.lang=L;document.title=L==="ru"?"Алла Исаева · UGC-портфолио":"Alla Isaeva · UGC portfolio";
+document.querySelectorAll("[data-t]").forEach(e=>e.innerHTML=t[e.dataset.t]);document.querySelectorAll("[data-l]").forEach(b=>b.setAttribute("aria-pressed",b.dataset.l===L));
+$("#fan").innerHTML=["Df7YxX8uLE7","Da0c6XGODHY","DQPjRt9DNDF","DZK39m_uxFQ","Dahlu_eNLc9"].map((id,n)=>card(WORKS.find(w=>w.id===id)).replace("<button",`<button style="--n:${n-2}"`)).join("");
+const b=BRANDS.map(x=>`<span>${L==="en"&&x==="Золотое Яблоко"?"Golden Apple":x}</span>`).join("");$("#track").innerHTML=b+b.replace(/<span/g,'<span aria-hidden="true"')+(b+b).replace(/<span/g,'<span aria-hidden="true"');
+$("#filters").innerHTML=Object.entries(t.cats).map(([k,v])=>`<button data-f="${k}">${v}</button>`).join("");
+$("#rows").innerHTML=["DVbcCLHDE6H","Da0c6XGODHY","DfcvRXCuZ3a","DfkaLDeOB3W"].map(id=>WORKS.find(w=>w.id===id)).map(w=>`<a href="#work" data-id="${w.id}"><span>${w[L]}</span><b>${vw(w)}</b></a>`).join("");
+$("#can").innerHTML=t.can.map((c,i)=>`<details ${i?"":"open"}><summary>${c[0]}</summary><p>${c[1]}</p></details>`).join("");
+$("#qs").innerHTML=t.q.map((q,n)=>`<h3>${q[0]}</h3><div class="chips">${q[1].map((o,i)=>`<button data-q="${n}" data-i="${i}">${o}</button>`).join("")}</div>`).join("");
+["prev","next","close"].forEach(k=>$("#"+k).setAttribute("aria-label",t[k]));grid();msg()}
+function show(i){cur=(i+list.length)%list.length;const w=list[cur];$("#vb").textContent=br(w);$("#vt").textContent=w[L];$("#vv").textContent=w.views?vw(w)+" "+T[L].views:"";
+$("#stage").innerHTML=w.video?`<video src="${w.video}" poster="${w.poster}" controls autoplay playsinline></video>`:`<iframe src="https://www.instagram.com/reel/${w.ig||w.id}/embed/" allow="autoplay;encrypted-media;fullscreen" title="${esc(w[L])}"></iframe>`;if(!$("#dlg").open)$("#dlg").showModal()}
+document.addEventListener("click",e=>{const b=e.target.closest("[data-l],[data-f],[data-q],[data-id]");if(!b)return;const d=b.dataset;
+if(d.l){L=d.l;try{localStorage.lang=L}catch(e){}draw()}else if(d.f){F=d.f;grid()}else if(d.q){A[d.q]=+d.i;msg()}else{e.preventDefault();if(!b.closest("#grid"))list=WORKS;show(list.findIndex(w=>w.id===d.id))}});
+$("#prev").onclick=()=>show(cur-1);$("#next").onclick=()=>show(cur+1);$("#close").onclick=()=>$("#dlg").close();
+$("#dlg").addEventListener("close",()=>{$("#stage").innerHTML="";list=WORKS.filter(w=>F==="all"||w.cat.split(" ").includes(F))});$("#dlg").onclick=e=>{if(e.target===$("#dlg"))$("#dlg").close()};
+addEventListener("keydown",e=>{if($("#dlg").open){if(e.key==="ArrowRight")show(cur+1);if(e.key==="ArrowLeft")show(cur-1)}});
+$("#copy").onclick=async()=>{const m=$("#msg");try{await navigator.clipboard.writeText(m.value)}catch(e){m.select();document.execCommand("copy")}$("#copy").textContent=T[L].copied;setTimeout(()=>$("#copy").textContent=T[L].copy,1800)};
+if(matchMedia("(hover:hover)").matches)$(".hero").addEventListener("pointermove",e=>$("#fan").style.setProperty("--lean",((e.clientX/innerWidth-.5)*7)+"deg"));
+$("#dm").href=CONTACT.direct;$("#tg").href=$("#ftg").href=CONTACT.telegram;$("#fig").href=CONTACT.instagram;if(CONTACT.email){$("#mail").hidden=false;$("#mail").onclick=()=>location.href="mailto:"+CONTACT.email+"?body="+encodeURIComponent($("#msg").value)}
+const hid=new Set(),bo=new IntersectionObserver(es=>{es.forEach(e=>e.isIntersecting?hid.add(e.target):hid.delete(e.target));$(".bar").classList.toggle("off",hid.size>0)});bo.observe($(".hero .acts"));bo.observe($("#brief"));
+if(DRAFT)document.body.insertAdjacentHTML("beforeend",'<div class="draft">Draft 1.2</div>');
+draw();
+</script></body></html>
