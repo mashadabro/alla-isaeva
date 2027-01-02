@@ -4,7 +4,7 @@
    The "noindex" line in index.html keeps the site out of Google until Alla approves it. */
 const DRAFT = false;
 const CONTACT = { direct:"https://ig.me/m/isaevaa.al", telegram:"https://t.me/isaevaaalla", instagram:"https://www.instagram.com/isaevaa.al/", email:"" };
-/* The Instagram phone above the videos. Numbers as shown on Instagram on Jan 1, 2027; pictures are in ig/ (a = profile, h0-h3 = highlights, g0-g5 = posts). */
+/* The Instagram phone above the videos. Numbers as shown on Instagram on Jan 1, 2027; pictures are in ig/ (a = profile, h0-h3 = highlights, p00 and on = all posts, links in ig/posts.js). */
 const INSTA = { user:"isaevaa.al", posts:379, followers:5668, following:408, name:"♡ алла | beauty & уютный lifestyle 🏡🎀",
  bio:["домик в лесу и пруд — моя маленькая жизнь мечты 🏡✨","🎀 beauty • sport • slow life 🌿"], link:"t.me/isaevaaalla", stories:["stretch","sporty","it’s me💋","week’n’d"] };
 const WORKS = [
